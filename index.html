@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cloud Cost Optimization Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Cloud Cost Optimization Dashboard</h1>
+
+    <div class="card">
+      <h2>Monthly Cloud Spending</h2>
+      <canvas id="costChart"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Optimization Tips</h2>
+
+      <ul>
+        <li>Stop unused EC2 instances</li>
+        <li>Use auto-scaling</li>
+        <li>Monitor storage usage</li>
+        <li>Delete unused snapshots</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Budget Alert</h2>
+
+      <p>
+        Alert: Monthly spending exceeded 80% of allocated budget.
+      </p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
